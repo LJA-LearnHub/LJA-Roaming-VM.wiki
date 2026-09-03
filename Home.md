@@ -1,3 +1,1 @@
 Welcome to the LJA-Roaming-VM wiki!
-
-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
